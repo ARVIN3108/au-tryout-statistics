@@ -157,7 +157,7 @@ export default async function Page({ params, searchParams }: Props) {
       </div>
       <div className="relative overflow-x-auto">
         {data.tryout.length != 0 ? (
-          variable.generation === "songolas" ? (
+          variable.generation === "leoverhse" ? (
             variable.type === "utbk" ? (
               compatibility.includes("EXTERNAL") ? (
                 (variable.lesson === "irt" && (
